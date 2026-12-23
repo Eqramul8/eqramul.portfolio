@@ -168,7 +168,7 @@ $(function () {
                 { num: 2, plain: 'namespace Eqramul.Portfolio.Core;', html: '<span class="tok-kw">namespace</span> <span class="tok-num">Eqramul.Portfolio.Core</span>;' },
                 { num: 3, plain: '', html: '&nbsp;' },
                 { num: 4, plain: 'public sealed record DeveloperProfile(', html: '<span class="tok-kw">public sealed record</span> <span class="tok-num">DeveloperProfile</span>(' },
-                { num: 5, plain: '    string Name = "Eqramul Haque",', html: '    <span class="tok-key">string</span> Name = <span class="tok-str">"Eqramul Haque"</span>,' },
+                { num: 5, plain: '    string Name = "Eqramul Hasan Tomal",', html: '    <span class="tok-key">string</span> Name = <span class="tok-str">"Eqramul Hasan Tomal"</span>,' },
                 { num: 6, plain: '    string Role = "Backend & Full-Stack",', html: '    <span class="tok-key">string</span> Role = <span class="tok-str">"Backend &amp; Full-Stack"</span>,' },
                 { num: 7, plain: '    string Framework = "ASP.NET Core 8",', html: '    <span class="tok-key">string</span> Framework = <span class="tok-str">"ASP.NET Core 8"</span>,' },
                 { num: 8, plain: '    string Database = "SQL Server + EF Core"', html: '    <span class="tok-key">string</span> Database = <span class="tok-str">"SQL Server + EF Core"</span>' },
@@ -194,7 +194,7 @@ $(function () {
                 { num: 2, plain: 'namespace App\\Services;', html: '<span class="tok-kw">namespace</span> <span class="tok-num">App\\Services</span>;' },
                 { num: 3, plain: '', html: '&nbsp;' },
                 { num: 4, plain: 'final class EngineerProfile {', html: '<span class="tok-kw">final class</span> <span class="tok-num">EngineerProfile</span> {' },
-                { num: 5, plain: "    public string $name = 'Eqramul Haque';", html: '    <span class="tok-kw">public</span> <span class="tok-key">string</span> $name = <span class="tok-str">\'Eqramul Haque\'</span>;' },
+                { num: 5, plain: "    public string $name = 'Eqramul Hasan Tomal';", html: '    <span class="tok-kw">public</span> <span class="tok-key">string</span> $name = <span class="tok-str">\'Eqramul Hasan Tomal\'</span>;' },
                 { num: 6, plain: "    public array $stack = [", html: '    <span class="tok-kw">public</span> <span class="tok-key">array</span> $stack = [' },
                 { num: 7, plain: "        'PHP 8.3', 'Laravel 11', 'MySQL', 'Redis'", html: '        <span class="tok-str">\'PHP 8.3\'</span>, <span class="tok-str">\'Laravel 11\'</span>, <span class="tok-str">\'MySQL\'</span>, <span class="tok-str">\'Redis\'</span>' },
                 { num: 8, plain: '    ];', html: '    ];' },
@@ -213,13 +213,13 @@ $(function () {
             console: {
                 badge: '1 ROW',
                 cmd: '$ git status -b | grep "Eqramul Portfolio"',
-                line1: 'Eqramul Haque | Full-Stack Developer | React · Node.js · Modern CSS',
+                line1: 'Eqramul Hasan Tomal | Full-Stack Developer | React · Node.js · Modern CSS',
                 line2: '(1 row affected) • Execution time: 2ms'
             },
             lines: [
                 { num: 1, plain: '-- Full-Stack Engineer Profile', html: '<span class="tok-cm">-- Full-Stack Engineer Profile</span>' },
                 { num: 2, plain: 'SELECT', html: '<span class="tok-kw">SELECT</span>' },
-                { num: 3, plain: "    FullName  = 'Eqramul Haque',", html: '    <span class="tok-key">FullName</span>  = <span class="tok-str">\'Eqramul Haque\'</span>,' },
+                { num: 3, plain: "    FullName  = 'Eqramul Hasan Tomal',", html: '    <span class="tok-key">FullName</span>  = <span class="tok-str">\'Eqramul Hasan Tomal\'</span>,' },
                 { num: 4, plain: "    Role      = 'Full-Stack Software Engineer',", html: '    <span class="tok-key">Role</span>      = <span class="tok-str">\'Full-Stack Software Engineer\'</span>,' },
                 { num: 5, plain: "    Backend   = 'Node.js, REST APIs, SQL & NoSQL',", html: '    <span class="tok-key">Backend</span>   = <span class="tok-str">\'Node.js, REST APIs, SQL &amp; NoSQL\'</span>,' },
                 { num: 6, plain: "    Databases = 'MySQL, PostgreSQL, MongoDB, Redis',", html: '    <span class="tok-key">Databases</span> = <span class="tok-str">\'MySQL, PostgreSQL, MongoDB, Redis\'</span>,' },
